@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:*SHUBHAM KUMAR* | | **Reg. No.:*26013866* | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:*2-11-2026* |  
 
 ---
 
@@ -59,83 +59,19 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ## CIRCUIT DIAGRAM
 
-### A. Line regulation
+<img width="516" height="185" alt="image" src="https://github.com/user-attachments/assets/bd367b5e-0693-4080-abca-c93f614dade5" />
 
-*[ Insert the line regulation circuit diagram here ]*
+### LOAD REHULATION:
 
-**Figure 1:** Zener voltage regulator – line regulation
+<img width="510" height="217" alt="image" src="https://github.com/user-attachments/assets/d344cf2e-eba5-42af-bb0a-734cba23296c" />
 
-### B. Load regulation
+line regulation:
+<img width="497" height="753" alt="image" src="https://github.com/user-attachments/assets/420b8500-3feb-4066-843b-f54e0ffad941" />
 
-*[ Insert the load regulation circuit diagram here ]*
 
-**Figure 2:** Zener voltage regulator – load regulation
+<img width="398" height="657" alt="image" src="https://github.com/user-attachments/assets/cd592717-49c8-46cd-b782-26cc1362bd39" />
 
-## SIMULATION USING PROTEUS
 
-Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
-
-### A. Line regulation – simulation
-
-*[ Paste the Proteus line regulation simulation screenshot here ]*
-
-**Figure 3:** Proteus simulation – line regulation
-
-### B. Load regulation – simulation
-
-*[ Paste the Proteus load regulation simulation screenshot here ]*
-
-**Figure 4:** Proteus simulation – load regulation
-
-## TABULATION
-
-### A. Line regulation (RL = ________ Ω, constant)
-
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
-
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-
-## FORMULAE
-
-- **% Line regulation = (ΔVo / ΔVin) × 100**
-- **% Load regulation = (VNL − VFL) / VFL × 100**
-- **Series resistance Rs = (Vin − Vz) / (Iz + IL)**
-
-ΔVo – change in output voltage; ΔVin – change in input voltage; VNL – no-load output voltage; VFL – full-load output voltage; Vz – Zener voltage; Iz – Zener current; IL – load current.
-
-## MODEL GRAPH
-
-### A. Line regulation (Vin vs Vo)
-
-*[ Paste / draw the line regulation graph here ]*
-
-**Figure 5:** Line regulation characteristics
-
-### B. Load regulation (RL vs Vo)
-
-*[ Paste / draw the load regulation graph here ]*
-
-**Figure 6:** Load regulation characteristics
 
 ## RESULT
 
